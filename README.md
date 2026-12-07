@@ -8,6 +8,17 @@ Boa is a beginner-friendly, general-purpose programming language project intende
 >
 > BOA Studio and the Boa language are actively evolving. Features, APIs, project formats and installation steps may change between releases. Do not assume every planned capability (including full AI model training, GPU acceleration or production deployment tooling) is available in this version.
 
+
+## Official documentation and downloads
+
+- **Documentation website:** [Boa Documentation](https://parangiya.github.io/Boa-Studio/)
+- **Download BOA Studio:** [Official downloads page](https://parangiya.github.io/Boa-Studio/downloads.html)
+- **GitHub Releases:** [Download installers and read release notes](https://github.com/parangiya/Boa-Studio/releases)
+
+The documentation source is maintained in the [`docs/` folder](docs/). To publish the website, configure GitHub Pages to deploy from the `main` branch and the `/docs` folder in the repository's Pages settings.
+
+---
+
 ---
 
 ## Contents
