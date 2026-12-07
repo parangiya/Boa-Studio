@@ -30,7 +30,7 @@ The documentation source is maintained in the [`docs/` folder](docs/). To publis
 - [System requirements](#system-requirements)
 - [Optional Gemini AI configuration](#optional-gemini-ai-configuration)
 - [For developers](#for-developers)
-- [Documentation & Learning](#Documentation-&-Learning)
+- [Documentation & Learning](#documentation--learning)
 - [Project structure](#project-structure)
 - [Boa project files](#boa-project-files)
 - [Troubleshooting](#troubleshooting)
