@@ -1,0 +1,21 @@
+# Welcome to BOA Studio
+import math
+import strings
+
+const APP_NAME = "Boa Starter"
+
+fn greet(target):
+    return "Hello, " + strings.upper(target) + "!"
+
+fn hypotenuse(a, b):
+    return math.sqrt(a * a + b * b)
+
+print(greet("Boa"))
+print("3-4-5 triangle hypotenuse: " + str(hypotenuse(3, 4)))
+
+let nums = [2, 4, 6, 8]
+let total = 0
+for n in nums:
+    total += n
+
+print("Sum of nums: " + str(total))

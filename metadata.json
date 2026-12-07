@@ -1,0 +1,6 @@
+{
+  "name": "BOA Studio",
+  "description": "Create. Compile. Execute. Build with Boa. Official IDE, compiler interface, and BOA IDLE environment for the Boa programming language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
