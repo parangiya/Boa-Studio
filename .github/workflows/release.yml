@@ -52,8 +52,8 @@ jobs:
 
       - name: Install Node dependencies & build frontend
         run: |
-          npm ci
-          npm run build
+         npm install --no-audit --no-fund
+         npm run build
 
       - name: Build Tauri bundles
         uses: tauri-apps/tauri-action@v0
