@@ -335,7 +335,7 @@ A license has not been specified in this README. Check the repository for a `LIC
 
 ## BOA Studio Preview
 
-![BOA Studio Screenshot](docs/assets/boa-studio-screenshot.png)
+![BOA Studio Screenshot](docs/assets/wdfweqwe.png)
 
 ---
 
