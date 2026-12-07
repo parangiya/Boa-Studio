@@ -35,6 +35,7 @@ The documentation source is maintained in the [`docs/` folder](docs/). To publis
 - [Troubleshooting](#troubleshooting)
 - [Roadmap](#roadmap)
 - [Contributing and support](#contributing-and-support)
+- [BOA Studio Preview](#BOA-Studio-Preview)
 
 ---
 
