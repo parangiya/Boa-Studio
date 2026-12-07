@@ -30,6 +30,7 @@ The documentation source is maintained in the [`docs/` folder](docs/). To publis
 - [System requirements](#system-requirements)
 - [Optional Gemini AI configuration](#optional-gemini-ai-configuration)
 - [For developers](#for-developers)
+- [Documentation & Learning](#Documentation-&-Learning)
 - [Project structure](#project-structure)
 - [Boa project files](#boa-project-files)
 - [Troubleshooting](#troubleshooting)
@@ -279,6 +280,23 @@ capabilities = ["fs.project_sandbox"]
 ```
 
 This is an illustrative project manifest. Check the current project parser and templates for the exact supported fields and capabilities.
+
+## Documentation & Learning
+
+Explore the official documentation and learning resources for Boa and BOA Studio.
+
+### 📚 Official Resources
+
+| Resource | Description |
+|---|---|
+| [BOA Studio Complete User Manual](docs/BOA_Studio_Complete_User_Manual.pdf) | Installation, interface, features and workflows |
+| [Boa Programming Complete Course](docs/Boa_Programming_Complete_Course.pdf) | A beginner-to-advanced programming course |
+| [Online Documentation](https://parangiya.github.io/Boa-Studio/) | Official BOA documentation website |
+| [Download BOA Studio](https://parangiya.github.io/Boa-Studio/downloads.html) | Download installers for Windows, Linux and macOS |
+
+### 🚀 Start Building with Boa
+
+Learn the language, explore BOA Studio, and start building your own projects.
 
 ## Troubleshooting
 
