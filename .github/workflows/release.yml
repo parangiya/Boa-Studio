@@ -44,7 +44,7 @@ jobs:
         with:
           targets: ${{ matrix.platform == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
 
-      - name: Install Linux Tauri WebKit dependencies
+            - name: Install Linux Tauri WebKit dependencies
         if: matrix.platform == 'ubuntu-22.04'
         run: |
           sudo apt-get update
@@ -52,8 +52,8 @@ jobs:
 
       - name: Install Node dependencies & build frontend
         run: |
-         npm install --no-audit --no-fund
-         npm run build
+          npm install --no-audit --no-fund
+          npm run build
 
       - name: Build Tauri bundles
         uses: tauri-apps/tauri-action@v0
