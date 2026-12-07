@@ -333,6 +333,10 @@ Before opening an issue, check whether it has already been reported. Include you
 
 A license has not been specified in this README. Check the repository for a `LICENSE` file before redistributing, modifying or using the source code commercially. If you maintain this project, add the intended license and its terms to the repository.
 
+## BOA Studio Preview
+
+![BOA Studio Screenshot](docs/assets/boa-studio-screenshot.png)
+
 ---
 
 **BOA — Build Beyond.**
